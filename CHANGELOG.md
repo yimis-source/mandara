@@ -6,6 +6,13 @@ About → What's new shows it too.
 
 ## Unreleased
 
+### Under the hood
+
+- **Builds no longer stall on Docker Hub.** The Alpine and Arch Linux
+  containers that build and check Mandara now come from the public mirror
+  of Docker's official images, so a busy Docker Hub no longer fails a
+  build or a release.
+
 ## 0.53.1 — 2026-12-16
 
 The network panel joins secured networks: Mandara now asks for Wi-Fi,
