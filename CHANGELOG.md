@@ -6,6 +6,18 @@ About → What's new shows it too.
 
 ## Unreleased
 
+A twentieth bar preset: Montaza Pier floats the bar clear of every edge.
+
+### New
+
+- **Montaza Pier, a twentieth bar preset.** Studio → Bars → Bar now offers
+  a bar that touches no edge at all: a rounded slab floating below the top
+  of the screen and clear of both sides, on a soft shadow, its items on
+  fine outlined chips and its icons on round outlined buttons. Panels
+  still pour out of it. Pick it in Studio or with
+  `mandara msg bar style montaza-pier`; any other preset puts your bar
+  back on its edge (#338).
+
 ## 0.53.1 — 2026-12-16
 
 The network panel joins secured networks: Mandara now asks for Wi-Fi,
