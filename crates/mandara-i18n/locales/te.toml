@@ -11359,3 +11359,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "సిస్టమ్ టైమ్ జోన్, నెట్‌వర్క్ సమయాన్ని సెట్ చేస్తుంది, గడియారం మీ స్థానంతో సరిపోకపోతే హెచ్చరిస్తుంది"
 "Lets you choose the clock and date formats for the bar and lock screen" = "బార్, లాక్ స్క్రీన్ కోసం గడియారం, తేదీ ఫార్మాట్‌లను ఎంచుకోనిస్తుంది"
 "Change the time or formats you see when you switch it off" = "ఆఫ్ చేసినప్పుడు మీకు కనిపించే సమయం లేదా ఫార్మాట్‌లను మార్చడం"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "కీబోర్డ్ షార్ట్‌కట్‌లు"
+"Edit Mandara's shortcuts and your compositor's own" = "Mandara షార్ట్‌కట్‌లను, మీ కంపోజిటర్ స్వంత షార్ట్‌కట్‌లను సవరించండి"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "కీలు నొక్కి Mandara షార్ట్‌కట్‌లను జోడించి మార్చనిస్తుంది, ఇప్పటికే వాడిన కాంబినేషన్‌లను గుర్తిస్తుంది"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "మీ కంపోజిటర్ స్వంత షార్ట్‌కట్‌లను చూపి, బ్యాకప్, అన్‌డూతో సురక్షితంగా సవరిస్తుంది"
+"Remove or stop a shortcut you already have when you switch it off" = "ఆఫ్ చేసినప్పుడు మీకు ఉన్న షార్ట్‌కట్‌ను తొలగించడం లేదా ఆపడం"

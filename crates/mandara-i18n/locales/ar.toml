@@ -11703,3 +11703,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "يضبط المنطقة الزمنية للنظام ووقت الشبكة، وينبّهك عندما تختلف الساعة عن موقعك"
 "Lets you choose the clock and date formats for the bar and lock screen" = "يتيح لك اختيار تنسيقات الساعة والتاريخ للشريط وشاشة القفل"
 "Change the time or formats you see when you switch it off" = "يغيّر الوقت أو التنسيقات التي تراها عند إيقافه"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "اختصارات لوحة المفاتيح"
+"Edit Mandara's shortcuts and your compositor's own" = "حرّر اختصارات Mandara واختصارات مدير التركيب الخاص بك"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "يتيح لك إضافة اختصارات Mandara وتغييرها بالضغط على المفاتيح، وينبّه إلى التركيبات المستخدمة مسبقًا"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "يعرض اختصارات مدير التركيب الخاصة ويحرّرها بأمان، مع نسخة احتياطية وتراجع"
+"Remove or stop a shortcut you already have when you switch it off" = "يزيل أو يوقف اختصارًا لديك عند إيقافه"

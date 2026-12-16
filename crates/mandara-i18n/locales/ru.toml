@@ -11699,3 +11699,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "Задаёт часовой пояс и сетевое время и предупреждает, если часы не совпадают с местоположением"
 "Lets you choose the clock and date formats for the bar and lock screen" = "Позволяет выбрать форматы времени и даты для панели и экрана блокировки"
 "Change the time or formats you see when you switch it off" = "Менять отображаемое время или форматы при отключении"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "Сочетания клавиш"
+"Edit Mandara's shortcuts and your compositor's own" = "Изменяйте сочетания Mandara и собственные сочетания композитора"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "Добавляйте и меняйте сочетания Mandara нажатием клавиш; занятые сочетания помечаются"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "Показывает собственные сочетания композитора и безопасно правит их с резервной копией и отменой"
+"Remove or stop a shortcut you already have when you switch it off" = "Удалять или отключать уже имеющиеся сочетания при выключении"

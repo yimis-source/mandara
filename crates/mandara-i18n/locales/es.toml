@@ -11694,3 +11694,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "Ajusta la zona horaria y la hora de red, y avisa cuando el reloj y tu ubicación no coinciden"
 "Lets you choose the clock and date formats for the bar and lock screen" = "Te deja elegir los formatos de hora y fecha de la barra y la pantalla de bloqueo"
 "Change the time or formats you see when you switch it off" = "Cambiar la hora o los formatos que ves al desactivarlo"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "Atajos de teclado"
+"Edit Mandara's shortcuts and your compositor's own" = "Edita los atajos de Mandara y los de tu compositor"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "Te deja añadir y cambiar los atajos de Mandara pulsando las teclas, y marca las combinaciones ya usadas"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "Muestra los atajos propios de tu compositor y los edita con seguridad, con copia y deshacer"
+"Remove or stop a shortcut you already have when you switch it off" = "Quitar o detener un atajo que ya tienes al desactivarlo"

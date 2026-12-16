@@ -11358,3 +11358,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "Huweka saa za eneo na saa ya mtandao, na huonya saa na mahali pako visipolingana"
 "Lets you choose the clock and date formats for the bar and lock screen" = "Hukuruhusu kuchagua miundo ya saa na tarehe kwa upau na skrini ya kufunga"
 "Change the time or formats you see when you switch it off" = "Kubadilisha saa au miundo unayoona unapokizima"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "Mikato ya kibodi"
+"Edit Mandara's shortcuts and your compositor's own" = "Hariri mikato ya Mandara na ya kitunzi chako"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "Hukuruhusu kuongeza na kubadilisha mikato ya Mandara kwa kubonyeza vitufe, na huonyesha michanganyiko iliyokwisha tumika"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "Huorodhesha mikato ya kitunzi chako na kuihariri kwa usalama, kwa nakala rudufu na kutengua"
+"Remove or stop a shortcut you already have when you switch it off" = "Kuondoa au kusimamisha mkato ulio nao unapokizima"

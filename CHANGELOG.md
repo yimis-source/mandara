@@ -127,6 +127,12 @@ can switch off in Studio → Plugins without losing a setting.
   or network time change still waiting for your password when you switch
   it off isn't lost: switch it back on and Studio shows it waiting, then
   its result. Mandara now has 99 built-in plugins. (#335)
+- **Keyboard shortcuts is a plugin.** Studio → Keyboard Shortcuts now
+  belongs to the Keyboard shortcuts plugin, on by default, and Mandara's
+  shortcuts sit in one tidy grouped list. Switching it off never removes
+  or stops a shortcut; only the editing waits for the plugin. The
+  shortcuts cheatsheet stays its own plugin. Mandara now has 100
+  built-in plugins. (#336)
 
 
 ### Improved

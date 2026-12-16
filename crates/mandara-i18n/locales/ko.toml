@@ -11458,3 +11458,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "시스템 시간대와 네트워크 시간을 설정하고, 시계와 위치가 맞지 않으면 알려 줍니다"
 "Lets you choose the clock and date formats for the bar and lock screen" = "바와 잠금 화면의 시계와 날짜 형식을 고를 수 있습니다"
 "Change the time or formats you see when you switch it off" = "끌 때 보이는 시간이나 형식을 바꾸는 일"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "키보드 단축키"
+"Edit Mandara's shortcuts and your compositor's own" = "Mandara의 단축키와 컴포지터 자체의 단축키를 편집"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "키를 눌러 Mandara 단축키를 추가하고 바꾸며, 이미 쓰인 조합을 표시합니다"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "컴포지터 자체 단축키를 보여 주고 백업과 실행 취소로 안전하게 편집합니다"
+"Remove or stop a shortcut you already have when you switch it off" = "끌 때 이미 있는 단축키를 지우거나 멈추는 일"

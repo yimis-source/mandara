@@ -11699,3 +11699,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "Sistem saat dilimini ve ağ saatini ayarlar, saat ile konumunuz uyuşmadığında uyarır"
 "Lets you choose the clock and date formats for the bar and lock screen" = "Çubuk ve kilit ekranı için saat ve tarih biçimlerini seçmenizi sağlar"
 "Change the time or formats you see when you switch it off" = "Kapattığınızda gördüğünüz saati ya da biçimleri değiştirmek"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "Klavye kısayolları"
+"Edit Mandara's shortcuts and your compositor's own" = "Mandara'nın ve bileşikleyicinizin kendi kısayollarını düzenleyin"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "Tuşlara basarak Mandara kısayollarını ekleyip değiştirmenizi sağlar, kullanılan tuş birleşimlerini işaretler"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "Bileşikleyicinizin kendi kısayollarını listeler ve yedek ile geri alma desteğiyle güvenle düzenler"
+"Remove or stop a shortcut you already have when you switch it off" = "Kapattığınızda mevcut bir kısayolu kaldırmak ya da durdurmak"

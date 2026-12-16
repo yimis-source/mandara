@@ -11698,3 +11698,10 @@
 "Sets the system time zone and network time, and warns when the clock and your location disagree" = "Stellt Zeitzone und Netzwerkzeit ein und warnt, wenn Uhr und Ort nicht zusammenpassen"
 "Lets you choose the clock and date formats for the bar and lock screen" = "Sie wählen Uhrzeit- und Datumsformate für Leiste und Sperrbildschirm"
 "Change the time or formats you see when you switch it off" = "Beim Ausschalten die angezeigte Zeit oder die Formate ändern"
+
+# ── Keyboard shortcuts plugin ─────────────────────────────────
+"Keyboard shortcuts" = "Tastenkürzel"
+"Edit Mandara's shortcuts and your compositor's own" = "Mandaras Tastenkürzel und die Ihres Compositors bearbeiten"
+"Lets you add and change Mandara's shortcuts by pressing the keys, and flags chords already taken" = "Sie fügen Mandaras Kürzel per Tastendruck hinzu oder ändern sie, belegte Kombinationen werden markiert"
+"Lists your compositor's own shortcuts and edits them safely, with a backup and undo" = "Listet die Kürzel Ihres Compositors und bearbeitet sie sicher, mit Sicherung und Rückgängig"
+"Remove or stop a shortcut you already have when you switch it off" = "Beim Ausschalten ein vorhandenes Kürzel entfernen oder stilllegen"
