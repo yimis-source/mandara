@@ -6,6 +6,24 @@ About → What's new shows it too.
 
 ## Unreleased
 
+### Improved
+
+- **MP4 and VP9 video wallpapers.** Choose an MP4, MOV or M4V, or a WebM
+  in VP9, VP8 or H.264, and Mandara converts it once to AV1 in the
+  background with your system's ffmpeg, then plays it. Your current
+  wallpaper stays until it's ready; the picker shows the progress and a
+  notification says when it's done. `mandara install` now offers ffmpeg as
+  an optional package. (#VIDEOISSUE)
+
+### Fixed
+
+- **Video wallpapers that didn't play now say why.** Setting a video
+  Mandara couldn't play used to leave the old wallpaper, or a blank grey
+  desktop after a restart, with no message. Now the picker, Studio and
+  `mandara msg wallpaper set` explain what's wrong and how to fix it (for
+  example, installing ffmpeg), and a wallpaper the desktop can't show is
+  reported once with a notification. (#VIDEOISSUE)
+
 ## 0.53.1 — 2026-12-16
 
 The network panel joins secured networks: Mandara now asks for Wi-Fi,
