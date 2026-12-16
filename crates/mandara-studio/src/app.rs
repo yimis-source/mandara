@@ -489,17 +489,9 @@ impl StudioView {
                 self.contributors.error = None;
             }
             if self.section == crate::registry::Section::GpuiUniverse {
-                self.universe.started = false;
-                self.universe.loading = false;
-                self.universe.generation = self.universe.generation.wrapping_add(1);
-                self.universe.projects.clear();
-                self.universe.hay.clear();
-                self.universe.categories.clear();
-                self.universe.grid_top.set(None);
-                self.universe.error = None;
-                self.universe.query.clear();
-                self.universe.search = None;
-                self.universe.with_picture = true;
+                // The catalog, its search text and the card focus go with
+                // their storage; the pictures once this update ends.
+                self.universe_reset(cx);
             }
             // The recorder's device and display lists are read afresh.
             self.recorder_row.new_visit();
@@ -527,7 +519,7 @@ impl StudioView {
                         mandara_ui::plugin_art::release_brand(cx);
                         contributors::release(cx);
                     }
-                    Section::GpuiUniverse => universe_page::release(cx),
+                    Section::Compositor => compositor_page::release(cx),
                     Section::Desktop => desktop_page::release(cx),
                     _ => {}
                 }
@@ -2799,6 +2791,7 @@ impl Render for StudioView {
                 cx.defer(contributors::release);
             }
             self.universe_reset(cx);
+            compositor_page::release(cx);
         }
         let fonts = mandara_ui::fonts::fonts(cx);
         // Grain behind the pages and on the cards (`[grain.studio]`, `[grain.cards]`).
