@@ -6,6 +6,9 @@ About → What's new shows it too.
 
 ## Unreleased
 
+Video wallpapers play from MP4, MOV and VP9 files too, and a wallpaper
+Mandara can't show now says so instead of failing quietly.
+
 ### Improved
 
 - **MP4 and VP9 video wallpapers.** Choose an MP4, MOV or M4V, or a WebM
