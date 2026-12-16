@@ -6,6 +6,9 @@ About → What's new shows it too.
 
 ## Unreleased
 
+Mandara's builds and releases no longer depend on Docker Hub letting
+GitHub's runners pull images.
+
 ### Under the hood
 
 - **Builds no longer stall on Docker Hub.** The Alpine and Arch Linux
