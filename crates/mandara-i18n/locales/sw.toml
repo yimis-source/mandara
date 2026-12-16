@@ -11342,3 +11342,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "Hutoa mipangilio ya uhuishaji yenye onyesho hai, pamoja na mpangilio wa mwendo na kasi kwa kila uso"
 "Answers the motion preset commands" = "Hujibu amri za mipangilio ya mwendo"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "Kubadilisha jinsi eneo-kazi linavyosonga unapokizima, au kuficha swichi za ufikivu"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "Violezo vya programu"
+"Your palette in other apps, with a catalog of templates" = "Paleti yako katika programu nyingine, pamoja na katalogi ya violezo"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "Violezo vilivyoingizwa vinaweza kuendesha amri za kusanidi programu. Kagua maelekezo yake kabla ya kuviwasha."
+"Theme changes use installed files without downloading again." = "Mabadiliko ya mandhari hutumia faili zilizosakinishwa bila kupakua tena."
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Huweka GTK, Qt, vituo na programu unazochagua katika paleti yako inapobadilika"
+"Lets you browse and review app templates, write your own and edit their sources" = "Hukuruhusu kuvinjari na kukagua violezo, kuandika vyako na kuhariri vyanzo vyake"
+"Undo the colours apps already have, or forget the templates you chose" = "Kutengua rangi ambazo programu tayari zinazo, au kusahau violezo ulivyochagua"

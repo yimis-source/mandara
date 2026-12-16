@@ -11682,3 +11682,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "Bietet Animationsvorlagen mit Live-Vorschau sowie Choreografie und Tempo je Oberfläche"
 "Answers the motion preset commands" = "Beantwortet die Befehle für Bewegungsvorlagen"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "Beim Ausschalten ändern, wie sich der Desktop bewegt, oder die Barrierefreiheits-Schalter verbergen"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "App-Vorlagen"
+"Your palette in other apps, with a catalog of templates" = "Ihre Palette in anderen Apps, mit einem Vorlagenkatalog"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "Importierte Vorlagen können Einrichtungsbefehle ausführen. Prüfen Sie ihre Anleitung, bevor Sie sie einschalten."
+"Theme changes use installed files without downloading again." = "Themenwechsel nutzen installierte Dateien, ohne erneut herunterzuladen."
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Hält GTK, Qt, Terminals und Ihre gewählten Apps in Ihrer Palette, wenn sie sich ändert"
+"Lets you browse and review app templates, write your own and edit their sources" = "Sie durchsuchen und prüfen App-Vorlagen, schreiben eigene und bearbeiten ihre Quellen"
+"Undo the colours apps already have, or forget the templates you chose" = "Die Farben zurücknehmen, die Apps schon haben, oder Ihre gewählten Vorlagen vergessen"

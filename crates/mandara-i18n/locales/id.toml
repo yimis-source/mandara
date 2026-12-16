@@ -11443,3 +11443,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "Menyediakan prasetel animasi dengan pratinjau langsung, serta koreografi dan kecepatan per permukaan"
 "Answers the motion preset commands" = "Menjawab perintah prasetel gerak"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "Mengubah gerak desktop saat Anda mematikannya, atau menyembunyikan sakelar aksesibilitas"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "Templat aplikasi"
+"Your palette in other apps, with a catalog of templates" = "Palet Anda di aplikasi lain, dengan katalog templat"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "Templat yang diimpor dapat menjalankan perintah penyiapan aplikasi. Periksa petunjuknya sebelum mengaktifkannya."
+"Theme changes use installed files without downloading again." = "Perubahan tema memakai berkas terpasang tanpa mengunduh ulang."
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Menjaga GTK, Qt, terminal, dan aplikasi pilihan Anda tetap mengikuti palet saat berubah"
+"Lets you browse and review app templates, write your own and edit their sources" = "Memungkinkan Anda menjelajah dan meninjau templat, menulis milik Anda, dan menyunting sumbernya"
+"Undo the colours apps already have, or forget the templates you chose" = "Membatalkan warna yang sudah dimiliki aplikasi, atau melupakan templat pilihan Anda"

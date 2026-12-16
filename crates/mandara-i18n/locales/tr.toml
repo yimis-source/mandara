@@ -11683,3 +11683,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "Canlı önizlemeli animasyon hazır ayarları, koreografi ve yüzey başına hızlar sunar"
 "Answers the motion preset commands" = "Hareket hazır ayarı komutlarını yanıtlar"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "Kapattığınızda masaüstünün hareketini değiştirmek ya da erişilebilirlik anahtarlarını gizlemek"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "Uygulama şablonları"
+"Your palette in other apps, with a catalog of templates" = "Paletiniz diğer uygulamalarda, şablon kataloğuyla"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "İçe aktarılan şablonlar uygulama kurulum komutları çalıştırabilir. Açmadan önce yönergelerini inceleyin."
+"Theme changes use installed files without downloading again." = "Tema değişiklikleri yeniden indirmeden kurulu dosyaları kullanır."
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Paletiniz değiştikçe GTK, Qt, terminalleri ve seçtiğiniz uygulamaları ona uydurur"
+"Lets you browse and review app templates, write your own and edit their sources" = "Şablonlara göz atıp incelemenizi, kendinizinkini yazmanızı ve kaynaklarını düzenlemenizi sağlar"
+"Undo the colours apps already have, or forget the templates you chose" = "Uygulamaların mevcut renklerini geri almak ya da seçtiğiniz şablonları unutmak"

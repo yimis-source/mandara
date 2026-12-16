@@ -11342,3 +11342,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "Cung cấp mẫu hoạt ảnh có xem trước trực tiếp, cùng biên đạo và tốc độ theo từng bề mặt"
 "Answers the motion preset commands" = "Phản hồi các lệnh mẫu chuyển động"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "Đổi cách màn hình chuyển động khi bạn tắt nó, hay ẩn các công tắc trợ năng"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "Mẫu ứng dụng"
+"Your palette in other apps, with a catalog of templates" = "Bảng màu của bạn trong các ứng dụng khác, kèm danh mục mẫu"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "Mẫu đã nhập có thể chạy lệnh thiết lập ứng dụng. Hãy xem hướng dẫn của chúng trước khi bật."
+"Theme changes use installed files without downloading again." = "Thay đổi chủ đề dùng tệp đã cài mà không tải lại."
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Giữ GTK, Qt, terminal và các ứng dụng bạn chọn theo bảng màu khi nó thay đổi"
+"Lets you browse and review app templates, write your own and edit their sources" = "Cho bạn duyệt và xem xét mẫu ứng dụng, tự viết mẫu và sửa nguồn của chúng"
+"Undo the colours apps already have, or forget the templates you chose" = "Hoàn tác màu mà ứng dụng đang có, hay quên các mẫu bạn đã chọn"

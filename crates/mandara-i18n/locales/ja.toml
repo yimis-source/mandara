@@ -11685,3 +11685,12 @@
 "Offers animation presets with a live preview, plus choreography and per-surface speeds" = "ライブプレビュー付きのアニメーションプリセットと、振り付け、サーフェスごとの速度を提供します"
 "Answers the motion preset commands" = "モーションプリセットのコマンドに応答します"
 "Change how the desktop moves when you switch it off, or hide the accessibility switches" = "オフにしたときにデスクトップの動きを変えたり、アクセシビリティのスイッチを隠したりすること"
+
+# ── App templates plugin ──────────────────────────────────────
+"App templates" = "アプリテンプレート"
+"Your palette in other apps, with a catalog of templates" = "ほかのアプリにもあなたのパレットを。テンプレートのカタログ付き"
+"Imported templates can run app setup commands. Check their instructions before switching them on." = "取り込んだテンプレートはアプリの設定コマンドを実行できます。オンにする前に手順を確認してください。"
+"Theme changes use installed files without downloading again." = "テーマの変更はインストール済みのファイルを使い、再ダウンロードしません。"
+"Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "パレットが変わると、GTK、Qt、ターミナル、選んだアプリもそれに合わせます"
+"Lets you browse and review app templates, write your own and edit their sources" = "アプリテンプレートの閲覧と確認、自作、ソースの編集ができます"
+"Undo the colours apps already have, or forget the templates you chose" = "アプリの現在の色を元に戻したり、選んだテンプレートを忘れたりすること"
