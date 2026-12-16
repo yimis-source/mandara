@@ -11673,3 +11673,8 @@
 "Downloads optional models and data, and clears caches you no longer need" = "Télécharge des modèles et données facultatifs, et vide les caches dont vous n'avez plus besoin"
 "Run a check while it's off, or keep you from backing up or resetting" = "Lancer une vérification quand il est désactivé, ni vous empêcher de sauvegarder ou de réinitialiser"
 "Maintenance was switched off, so the job stopped after its current step" = "Maintenance a été désactivé : la tâche s'est arrêtée après son étape en cours"
+"Font families, size and weight, and syncing them to your apps" = "Familles de polices, taille et graisse, et leur synchronisation avec vos apps"
+"Lets you choose the interface, display, Arabic and monospace fonts, their size and weight" = "Vous choisissez les polices d'interface, d'affichage, arabe et à chasse fixe, leur taille et graisse"
+"Syncs your fonts to GTK, Qt and fontconfig when System font sync is on" = "Synchronise vos polices avec GTK, Qt et fontconfig quand la synchronisation système est active"
+"Change the fonts in use when you switch it off" = "Changer les polices utilisées quand vous le désactivez"
+"The shell keeps drawing with these while Typography is off." = "Le shell continue d'utiliser celles-ci tant que Typographie est désactivé."

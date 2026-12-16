@@ -11432,3 +11432,8 @@
 "Downloads optional models and data, and clears caches you no longer need" = "مدل‌ها و داده‌های اختیاری را بارگیری می‌کند و حافظه‌های نهانی را که دیگر لازم ندارید پاک می‌کند"
 "Run a check while it's off, or keep you from backing up or resetting" = "در حالت خاموش بررسی‌ای اجرا کند، یا جلوی پشتیبان‌گیری یا بازنشانی را بگیرد"
 "Maintenance was switched off, so the job stopped after its current step" = "نگهداری خاموش شد، پس کار پس از گام فعلی‌اش متوقف شد"
+"Font families, size and weight, and syncing them to your apps" = "خانواده‌های قلم، اندازه و وزن، و همگام‌سازی آن‌ها با برنامه‌هایتان"
+"Lets you choose the interface, display, Arabic and monospace fonts, their size and weight" = "به شما امکان می‌دهد قلم‌های رابط، نمایشی، عربی و هم‌عرض و اندازه و وزنشان را انتخاب کنید"
+"Syncs your fonts to GTK, Qt and fontconfig when System font sync is on" = "وقتی همگام‌سازی قلم سیستم روشن است، قلم‌هایتان را با GTK، Qt و fontconfig همگام می‌کند"
+"Change the fonts in use when you switch it off" = "هنگام خاموش کردن، قلم‌های در حال استفاده را تغییر دهد"
+"The shell keeps drawing with these while Typography is off." = "تا وقتی تایپوگرافی خاموش است، پوسته با همین‌ها رسم می‌کند."

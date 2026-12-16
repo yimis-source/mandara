@@ -11674,3 +11674,8 @@
 "Downloads optional models and data, and clears caches you no longer need" = "任意のモデルとデータをダウンロードし、不要になったキャッシュを消去します"
 "Run a check while it's off, or keep you from backing up or resetting" = "オフの間に点検を行ったり、バックアップやリセットを妨げたりすること"
 "Maintenance was switched off, so the job stopped after its current step" = "メンテナンスがオフになったため、ジョブは現在のステップの後で停止しました"
+"Font families, size and weight, and syncing them to your apps" = "フォントファミリー、サイズとウェイト、アプリへの同期"
+"Lets you choose the interface, display, Arabic and monospace fonts, their size and weight" = "UI、見出し、アラビア文字、等幅のフォントとそのサイズ・ウェイトを選べます"
+"Syncs your fonts to GTK, Qt and fontconfig when System font sync is on" = "システムフォント同期がオンのとき、フォントを GTK、Qt、fontconfig に同期します"
+"Change the fonts in use when you switch it off" = "オフにしたときに使用中のフォントを変えること"
+"The shell keeps drawing with these while Typography is off." = "タイポグラフィがオフの間も、シェルはこれらで描画します。"
