@@ -149,6 +149,13 @@ can switch off in Studio → Plugins without losing a setting.
   button or opens a section, and the arrow keys, Page Up/Down, Home and
   End move a slider. Searching for a setting of a plugin that's off now
   says nothing matches instead of showing an empty page. (#328)
+- **App templates come with Mandara.** The community and official app
+  templates in Studio → Templates now ship inside Mandara, compressed, so
+  the catalog opens instantly, works offline and never contacts another
+  server. Each release carries the newest templates, with their sources
+  and licences noted. Your enabled templates, approvals and any catalogs
+  you added yourself carry over as they are. (#337)
+
 
 ### Fixed
 
