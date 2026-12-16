@@ -11352,3 +11352,10 @@
 "Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "ప్యాలెట్ మారినప్పుడు GTK, Qt, టెర్మినల్‌లు, మీరు ఎంచుకున్న యాప్‌లను దానికి అనుగుణంగా ఉంచుతుంది"
 "Lets you browse and review app templates, write your own and edit their sources" = "యాప్ టెంప్లేట్‌లను బ్రౌజ్ చేసి సమీక్షించడానికి, మీవి రాయడానికి, వాటి మూలాలను సవరించడానికి వీలిస్తుంది"
 "Undo the colours apps already have, or forget the templates you chose" = "యాప్‌లకు ఇప్పటికే ఉన్న రంగులను రద్దు చేయడం, లేదా మీరు ఎంచుకున్న టెంప్లేట్‌లను మర్చిపోవడం"
+
+# ── Date, time & location plugin ──────────────────────────────
+"Date, time & location" = "తేదీ, సమయం & స్థానం"
+"The system clock's time zone and network time, plus clock and date formats" = "సిస్టమ్ గడియారపు టైమ్ జోన్, నెట్‌వర్క్ సమయం, అలాగే గడియారం, తేదీ ఫార్మాట్‌లు"
+"Sets the system time zone and network time, and warns when the clock and your location disagree" = "సిస్టమ్ టైమ్ జోన్, నెట్‌వర్క్ సమయాన్ని సెట్ చేస్తుంది, గడియారం మీ స్థానంతో సరిపోకపోతే హెచ్చరిస్తుంది"
+"Lets you choose the clock and date formats for the bar and lock screen" = "బార్, లాక్ స్క్రీన్ కోసం గడియారం, తేదీ ఫార్మాట్‌లను ఎంచుకోనిస్తుంది"
+"Change the time or formats you see when you switch it off" = "ఆఫ్ చేసినప్పుడు మీకు కనిపించే సమయం లేదా ఫార్మాట్‌లను మార్చడం"

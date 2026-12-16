@@ -11350,3 +11350,10 @@
 "Keeps GTK, Qt, terminals and the apps you choose in your palette as it changes" = "Mantém GTK, Qt, terminais e os apps escolhidos na sua paleta quando ela muda"
 "Lets you browse and review app templates, write your own and edit their sources" = "Permite explorar e revisar modelos, escrever os seus e editar as fontes"
 "Undo the colours apps already have, or forget the templates you chose" = "Desfazer as cores que os apps já têm, nem esquecer os modelos escolhidos"
+
+# ── Date, time & location plugin ──────────────────────────────
+"Date, time & location" = "Data, hora e local"
+"The system clock's time zone and network time, plus clock and date formats" = "O fuso horário e a hora de rede do relógio do sistema, além dos formatos de hora e data"
+"Sets the system time zone and network time, and warns when the clock and your location disagree" = "Define o fuso horário e a hora de rede, e avisa quando o relógio e seu local não batem"
+"Lets you choose the clock and date formats for the bar and lock screen" = "Permite escolher os formatos de hora e data da barra e da tela de bloqueio"
+"Change the time or formats you see when you switch it off" = "Mudar a hora ou os formatos que você vê ao desligá-lo"

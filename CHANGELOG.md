@@ -115,6 +115,12 @@ can switch off in Studio → Plugins without losing a setting.
   next app (a template or setup command already running finishes).
   `mandara msg theme apps disable` still undoes the template you name,
   and only that one. Mandara now has 98 built-in plugins. (#334)
+- **Date, time & location is a plugin.** The clock side of Studio → Date,
+  Time & Location now belongs to the Date, time & location plugin, on by
+  default. Switching it off never changes your clock: the formats and
+  time zone keep applying, while the system clock controls and the `time`
+  commands wait for the plugin. Your location, weather and calendar
+  events stay on the page. Mandara now has 99 built-in plugins. (#335)
 
 
 ### Improved
