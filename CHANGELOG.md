@@ -7,7 +7,7 @@ About → What's new shows it too.
 ## Unreleased
 
 Mandara's builds and releases no longer depend on Docker Hub letting
-GitHub's runners pull images.
+GitHub's runners pull images, and checks on pull requests finish sooner.
 
 ### Under the hood
 
@@ -15,6 +15,10 @@ GitHub's runners pull images.
   containers that build and check Mandara now come from the public mirror
   of Docker's official images, so a busy Docker Hub no longer fails a
   build or a release.
+- **Pull request checks finish sooner.** A pull request now builds the Nix
+  package against the current stable NixOS only; every push to main, and so
+  every release, still builds it against stable, unstable and the previous
+  release.
 
 ## 0.53.1 — 2026-12-16
 
